@@ -1,12 +1,12 @@
 # Xây dựng Mô hình Xác thực Liên tục dựa trên Danh tính, Trạng thái Thiết bị và Điểm Rủi ro
 
-Đồ án cuối kỳ học phần **An toàn và Bảo mật Hệ thống Thông tin**.
+Đồ án cuối kỳ học phần An toàn và Bảo mật Hệ thống Thông tin.
 
-- **Sinh viên thực hiện:** Nguyễn Trần Hữu Đức
-- **MSSV:** `[Điền MSSV]`
-- **Lớp:** `[Điền lớp]`
-- **Giảng viên hướng dẫn:** `[Điền tên giảng viên]`
-- **Năm học:** 2026 – 2027
+- Sinh viên thực hiện: Nguyễn Trần Hữu Đức
+- MSSV: 1150080049
+- Lớp: 11_CNPM1
+- Giảng viên hướng dẫn: ThS. Phạm Trọng Huynh
+- Năm học: 2026 – 2027
 
 ---
 
@@ -64,47 +64,7 @@ Các thành phần Risk Score, Device Posture và quyết định xác thực li
 
 ---
 
-## 2. Cấu trúc Thư mục Dự án
 
-Cấu trúc thư mục mã nguồn chính:
-
-```text
-AT-BM-HTTT/
-│
-├── README.md
-│
-├── gk/
-│   └── keycloak-oidc-jwt-opa-demo-master/
-│       └── keycloak-oidc-jwt-opa-demo-master/
-│           │
-│           ├── docker-compose.yaml
-│           ├── demo-realm.json
-│           ├── build.sh
-│           ├── .gitignore
-│           │
-│           ├── bundles/
-│           │
-│           ├── policies/
-│           │   ├── authz.rego
-│           │   ├── request.rego
-│           │   └── token.rego
-│           │
-│           └── dataset/
-│               ├── README.md
-│               ├── RESULTS.md
-│               ├── dataset_manifest.txt.txt
-│               ├── archive.zip
-│               ├── rba-dataset.csv
-│               │
-│               └── sample/
-│                   └── rba-sample-100k.csv
-│
-├── report/
-│   └── Bao_cao_xac_thuc_lien_tuc_45_trang.docx
-│
-└── presentation/
-    └── ATBM_CK.pptx
-```
 
 ### Chức năng các thành phần chính
 
@@ -122,7 +82,7 @@ AT-BM-HTTT/
 
 ---
 
-## 3. Hướng dẫn Cài đặt & Chạy Chương trình
+## 2. Hướng dẫn Cài đặt & Chạy Chương trình
 
 ### Yêu cầu môi trường
 
@@ -248,9 +208,9 @@ Lệnh trên dừng các container thuộc Docker Compose.
 
 ---
 
-## 4. Kiểm thử và Đánh giá Hệ thống
+## 3. Kiểm thử và Đánh giá Hệ thống
 
-### 4.1. Kiểm thử xác thực và phân quyền RBAC
+### 3.1. Kiểm thử xác thực và phân quyền RBAC
 
 Các trường hợp kiểm thử chính:
 
@@ -265,7 +225,7 @@ Các trường hợp kiểm thử chính:
 
 Kết quả kiểm thử cho thấy hệ thống Keycloak và OPA có thể phối hợp xác thực danh tính thông qua JWT và kiểm tra quyền truy cập theo vai trò người dùng.
 
-### 4.2. Các kịch bản xác thực liên tục đề xuất
+### 3.2. Các kịch bản xác thực liên tục đề xuất
 
 | STT | Tình huống | Đánh giá |
 |---|---|---|
@@ -277,7 +237,7 @@ Kết quả kiểm thử cho thấy hệ thống Keycloak và OPA có thể ph�
 | 6 | JWT hết hạn hoặc không hợp lệ | Từ chối truy cập |
 | 7 | Người dùng thực hiện hành động không có quyền | Từ chối truy cập |
 
-### 4.3. Các chỉ số đánh giá
+### 3.3. Các chỉ số đánh giá
 
 Đề tài sử dụng hoặc đề xuất các chỉ số sau để đánh giá mô hình:
 
@@ -293,9 +253,9 @@ Các kết quả mô phỏng trong báo cáo và slide chỉ mang tính minh h�
 
 ---
 
-## 5. Giới hạn và Hướng Phát triển
+## 4. Giới hạn và Hướng Phát triển
 
-### 5.1. Giới hạn
+### 4.1. Giới hạn
 
 1. Hệ thống hiện tại chủ yếu chứng minh cơ chế xác thực JWT và phân quyền RBAC.
 2. Chưa triển khai hoàn chỉnh quy trình xác thực liên tục trong suốt phiên làm việc.
@@ -305,7 +265,7 @@ Các kết quả mô phỏng trong báo cáo và slide chỉ mang tính minh h�
 6. Các trọng số và ngưỡng Risk Score cần được kiểm nghiệm và hiệu chỉnh bằng dữ liệu thực nghiệm.
 7. Chưa đánh giá đầy đủ hiệu năng hệ thống khi có nhiều người dùng truy cập đồng thời.
 
-### 5.2. Hướng phát triển
+### 4.2. Hướng phát triển
 
 - Hoàn thiện Risk Engine để tự động tính toán điểm rủi ro.
 - Tích hợp thông tin Device Posture từ các nguồn giám sát thiết bị.
@@ -317,7 +277,7 @@ Các kết quả mô phỏng trong báo cáo và slide chỉ mang tính minh h�
 
 ---
 
-## 6. Tài liệu Tham khảo
+## 5. Tài liệu Tham khảo
 
 1. *From cybersecurity to cyber resilience: a systemic and scalable approach for improving resilience and adaptive capacity.*
 2. Kaggle, *Login Data Set for Risk-Based Authentication.*
