@@ -1,4 +1,4 @@
-# Xây dựng Mô hình Xác thực Liên tục dựa trên Danh tính, Trạng thái Thiết bị và Điểm Rủi ro
+
 
 Đồ án cuối kỳ học phần An toàn và Bảo mật Hệ thống Thông tin.
 
